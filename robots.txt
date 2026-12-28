@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cabinetmakertrip.github.io/overlay-blocker-game-performance-blocks-overl/sitemap.xml
